@@ -1,8 +1,8 @@
 DEVICE = up5k
 PACKAGE = sg48
-TOP = leds
+TOP = top
 
-SOURCES = src/leds.v
+SOURCES = src/counter60.v src/seg.v src/divide.v src/top.v src/debouncer.v
 PCF = constraints/icesugar.pcf
 
 BUILD_DIR = build
